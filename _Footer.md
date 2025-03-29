@@ -2,7 +2,7 @@
 
 [Rust by Example 한국어 위키](https://rust-kr.github.io/rust-by-example-ko) Copyright (c) 2020-2021 [Rust Korean Community][rustkr] under MIT-Apache2.0 License.
 
-[Rust by Example Rewrite Project](https://rbe.hotors.kr) and its [Wiki](https://github.com/HotoRas/rust-by-example-ko/wiki) Copyright (c) 2020-2025 [Rust Korean Community] and [HotoRas](https://github.com/HotoRas) under MIT-Apache2.0 License.
+[Rust by Example Rewrite Project](https://rbe.hotors.kr) and its [Wiki](https://github.com/HotoRas/rust-by-example-ko/wiki) Copyright (c) 2020-2025 [Rust Korean Community][rustkr] and [HotoRas](https://github.com/HotoRas) under MIT-Apache2.0 License.
 
 Contacts:
 - The Rust Programming Language Team:
